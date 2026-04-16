@@ -1,0 +1,6 @@
+insightface>=0.7.3
+onnxruntime>=1.17.0
+opencv-python>=4.9.0
+numpy>=1.24.0
+yt-dlp>=2024.1.0
+websockets>=12.0
